@@ -1,3 +1,5 @@
+//abstraction example
+
 //Date class
 const date = new Date()
 console.log(date)
